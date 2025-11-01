@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Laboratorio 6 | Pedro Bautista Miranda (2173863)</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-light">
+<nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top border-bottom">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">LAB6</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link " href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link " href="pagina1.html">Página 1</a></li>
+        <li class="nav-item"><a class="nav-link active" href="pagina2.html">Página 2</a></li>
+        <li class="nav-item"><a class="nav-link " href="pagina3.html">Página 3</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="container py-5">
+  <header class="mb-4">
+    <h1 class="display-6">Página 2</h1>
+    <p class="text-muted mb-0">Ejemplos con texto, imágenes y componentes de Bootstrap.</p>
+  </header>
+  <div class="row g-4">
+    <div class="col-md-6">
+      <p>Primer párrafo de la Página 2 sobre interfaces responsivas.</p>
+      <p>Segundo párrafo: navegación con sección activa entre páginas.</p>
+      <p>Tercer párrafo: imágenes SVG locales para visualización correcta.</p>
+    </div>
+    <div class="col-md-6">
+      <img src="assets/img3.svg" class="img-fluid rounded-soft shadow-sm mb-3" alt="img">
+      <img src="assets/img4.svg" class="img-fluid rounded-soft shadow-sm mb-3" alt="img">
+      <img src="assets/img5.svg" class="img-fluid rounded-soft shadow-sm" alt="img">
+    </div>
+  </div>
+  <hr class="my-5">
+  
+<div class="mb-4">
+  <div class="alert alert-primary" role="alert">Mensaje informativo.</div>
+  <div class="alert alert-success" role="alert">Operación exitosa.</div>
+  <div class="alert alert-warning" role="alert">Advertencia.</div>
+</div>
+<button type="button" class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#ejModal">Abrir Modal</button>
+<div class="modal fade" id="ejModal" tabindex="-1">
+  <div class="modal-dialog"><div class="modal-content">
+    <div class="modal-header"><h1 class="modal-title fs-5">Modal</h1><button class="btn-close" data-bs-dismiss="modal"></button></div>
+    <div class="modal-body">Componente interactivo de Bootstrap.</div>
+    <div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button></div>
+  </div></div>
+</div>
+
+</section>
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+  <div id="liveToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+    <div class="toast-header">
+      <strong class="me-auto">Página 2</strong><small>Listo</small>
+      <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+    </div>
+    <div class="toast-body">¡Toast de Bootstrap en la Página 2!</div>
+  </div>
+</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body></html>

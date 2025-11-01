@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Laboratorio 6 | Pedro Bautista Miranda (2173863)</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-light">
+<nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top border-bottom">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">LAB6</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link " href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link active" href="pagina1.html">Página 1</a></li>
+        <li class="nav-item"><a class="nav-link " href="pagina2.html">Página 2</a></li>
+        <li class="nav-item"><a class="nav-link " href="pagina3.html">Página 3</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="container py-5">
+  <header class="mb-4">
+    <h1 class="display-6">Página 1</h1>
+    <p class="text-muted mb-0">Ejemplos con texto, imágenes y componentes de Bootstrap.</p>
+  </header>
+  <div class="row g-4">
+    <div class="col-md-6">
+      <p>Primer párrafo de la Página 1 sobre interfaces responsivas.</p>
+      <p>Segundo párrafo: navegación con sección activa entre páginas.</p>
+      <p>Tercer párrafo: imágenes SVG locales para visualización correcta.</p>
+    </div>
+    <div class="col-md-6">
+      <img src="assets/img2.svg" class="img-fluid rounded-soft shadow-sm mb-3" alt="img">
+      <img src="assets/img3.svg" class="img-fluid rounded-soft shadow-sm mb-3" alt="img">
+      <img src="assets/img4.svg" class="img-fluid rounded-soft shadow-sm" alt="img">
+    </div>
+  </div>
+  <hr class="my-5">
+  
+<div class="row g-4">
+  <div class="col-lg-6">
+    <div id="carrusel" class="carousel slide shadow-sm rounded overflow-hidden">
+      <div class="carousel-inner">
+        <div class="carousel-item active"><img src="assets/img2.svg" class="d-block w-100" alt=""></div>
+        <div class="carousel-item"><img src="assets/img3.svg" class="d-block w-100" alt=""></div>
+        <div class="carousel-item"><img src="assets/img4.svg" class="d-block w-100" alt=""></div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carrusel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carrusel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Siguiente</span>
+      </button>
+    </div>
+  </div>
+  <div class="col-lg-6">
+    <div class="accordion" id="acordeon">
+      <div class="accordion-item">
+        <h2 class="accordion-header"><button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#sec1">¿Qué es Bootstrap?</button></h2>
+        <div id="sec1" class="accordion-collapse collapse show"><div class="accordion-body">Framework CSS con componentes listos.</div></div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#sec2">¿Para qué sirve un carrusel?</button></h2>
+        <div id="sec2" class="accordion-collapse collapse"><div class="accordion-body">Mostrar contenido en diapositivas.</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</section>
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+  <div id="liveToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+    <div class="toast-header">
+      <strong class="me-auto">Página 1</strong><small>Listo</small>
+      <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+    </div>
+    <div class="toast-body">¡Toast de Bootstrap en la Página 1!</div>
+  </div>
+</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body></html>
